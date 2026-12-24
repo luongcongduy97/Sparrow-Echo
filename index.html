@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sparrow Echo</title>
-<meta name="description" content="A ten-second time-loop puzzle. Team up with your past selves to steal seeds from Fat Hen.">
+<meta name="description" content="A twenty-second time-loop puzzle. Team up with your past selves to steal seeds from Fat Hen.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#7FA548">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='15' cy='17' r='12' fill='%238A5636'/%3E%3Cpath d='M25 14l7 3-7 3z' fill='%23F2A03A'/%3E%3Ccircle cx='19' cy='13' r='2.4' fill='%232A2440'/%3E%3C/svg%3E">
@@ -122,8 +122,8 @@ h1 span{display:block;text-shadow:.07em .05em 0 #49B8FF,.14em .1em 0 #A97BFF,.21
 'use strict';
 /* ===== SIM: fixed 60 Hz steps, no randomness, only + - * / and sqrt, so every browser agrees ===== */
 const Sim=(()=>{
-  const DT=1/60,TURN=600,MAX=5,NONE=7|7<<4;
-  const BIRD={r:.3,v:4.4,carry:3.2,k:.2},HEN={r:.6,v:3.5,mad:4.7,walk:3.2,k:.075,reach:.85,lost:36,gloat:75};
+  const DT=1/60,TURN=1200,MAX=5,NONE=7|7<<4;
+  const BIRD={r:.3,v:4.4,carry:3.2,k:.2},HEN={r:.6,v:2.625,mad:3.525,walk:2.4,k:.075,reach:.85,lost:36,gloat:75};
   const HEAR=[1.5,4.4,9],DOZE=[0,1.4,9],PULL=[0,1.2,4.5];          // by loudness: 0 still, 1 flying, 2 calling
   const PECK=14,CALL=50,PICK=.9,NEST=1.15,PLATE=.6;
   const SPOT=[[0,0],[.55,.4],[.55,-.4],[-.45,.5],[-.45,-.5]];
@@ -245,12 +245,12 @@ const Sim=(()=>{
 /* walls: [x, z, half width, half depth]. plates: [x, z, colour]. gates: [x, z, half width, half depth, colour] */
 const LEVELS=[
   {name:'First Crumb',say:['She\'s asleep. Take one. Quietly.','Peck next to the seed, then fly it home.'],need:1,sleep:1,nest:[-5.6,1],hen:[5.2,-2.7],seeds:[[2.6,1.8]],walls:[[-1.4,1.4,.45,1.5],[5,-.6,1.6,.4]]},
-  {name:'Two of Me',say:['Fat Hen chases whoever is near and loud.','Lead her away. Time starts when you move.','That blue bird is you, ten seconds ago.','Let it lead her away, then take the seed home.'],need:1,nest:[-6.3,0],hen:[3.7,0],seeds:[[6.6,0]],walls:[[5.5,-1.35,2,.45],[5.5,1.35,2,.45],[-.6,0,.5,1.4]]},
-  {name:'Loud and Near',say:['Two seeds, one beak each.','Peck at nothing to call out. Loud beats near.','Every turn adds a bird.','All the seeds must come home in the same ten seconds.'],need:2,nest:[-6.3,0],hen:[2.2,0],seeds:[[6.3,-3.4],[6.3,3.4]],walls:[[-1.4,0,.45,1.3],[4.7,-1.9,1,.4],[4.7,1.9,1,.4]]},
-  {name:'Hold the Door',say:['Someone has to hold the door. Someone is you.','Stand on the plate until the time runs out.','Your echo is holding it now.','Slip through.'],need:1,sleep:1,nest:[-6,1.2],hen:[5.8,-3],seeds:[[5.2,1]],walls:[[1,-2.8,.4,1.7],[1,2.8,.4,1.7]],sw:[[-2.6,-3.2,0]],gates:[[1,0,.16,1.1,0]]},
+  {name:'Two of Me',say:['Fat Hen chases whoever is near and loud.','Lead her away. Time starts when you move.','That blue bird is you, twenty seconds ago.','Let it lead her away, then take the seed home.'],need:1,nest:[-6.3,0],hen:[2.2,0],seeds:[[6.7,0]],walls:[[4.75,-1.35,2.75,.45],[4.75,1.35,2.75,.45],[-1.6,0,.45,1.4]]},
+  {name:'Loud and Near',say:['Three seeds, one beak each.','Peck at nothing to call out. Loud beats near.','Every turn adds a bird.','All the seeds must come home in the same turn.'],need:3,nest:[-6.3,0],hen:[2.2,0],seeds:[[6.3,-3.4],[6.3,3.4],[6.6,0]],walls:[[-1.4,0,.45,1.3],[4.7,-1.9,1,.4],[4.7,1.9,1,.4]]},
+  {name:'Hold the Door',say:['Someone has to hold the door. Someone is you.','Stand on the plate, then press Done.','Your echo is holding it now.','Slip through.'],need:1,sleep:1,nest:[-6,1.2],hen:[5.8,-3],seeds:[[5.2,1]],walls:[[1,-2.8,.4,1.7],[1,2.8,.4,1.7]],sw:[[-2.6,-3.2,0]],gates:[[1,0,.16,1.1,0]]},
   {name:'Door and Dinner',say:['Same door. Now she is awake behind it.','Hold, distract, carry, carry.'],need:2,nest:[-4.8,0],hen:[5.2,0],seeds:[[5.2,-3.4],[5.2,3.4]],walls:[[-.4,-2.8,.4,1.7],[-.4,2.8,.4,1.7],[3,0,.4,1.1,'hay']],sw:[[-2.8,3.5,0]],gates:[[-.4,0,.16,1.1,0]]},
   {name:'Two Doors',say:['Two doors, two plates, one light sleeper.','Calling wakes her. So does flying too close.'],need:2,sleep:1,nest:[-5.6,-2],hen:[-.6,2.9],seeds:[[5.6,2.9],[5.6,.7]],walls:[[-2.2,-3.6,.4,.9],[-2.2,2,.4,2.5],[3.2,-2,.4,2.5],[3.2,3.6,.4,.9]],sw:[[-4.8,3.2,0],[1.2,-3.5,1]],gates:[[-2.2,-1.6,.16,1.1,0],[3.2,1.6,.16,1.1,1]]},
-  {name:'Hen House',say:['Doors keep things in, too.','Could Fat Hen fit in that pen?'],need:3,nest:[-6.2,0],hen:[1.4,.4],seeds:[[.2,3.5],[2.8,3.5],[1.4,-3.4]],walls:[[5.7,-1.7,1.8,.35],[5.7,1.7,1.8,.35]],sw:[[-1.8,-3.3,0]],gates:[[4.05,0,.16,1.35,0]]},
+  {name:'Hen House',say:['Doors keep things in, too.','Could Fat Hen fit in that pen? Call her in.'],need:4,nest:[-6.2,0],hen:[1.4,.4],seeds:[[3.4,3.6],[6.5,3.5],[3.4,-3.6],[6.5,-3.5]],walls:[[5.7,-1.7,1.8,.35],[5.7,1.7,1.8,.35]],sw:[[-1.8,-3.3,0]],gates:[[4.05,0,.16,1.35,0]]},
   {name:'On the Beat',say:['This door wants both plates at once.','And she is right in front of it.'],need:2,nest:[-6.2,0],hen:[1.5,0],seeds:[[5.9,-1.7],[5.9,1.7]],walls:[[3.4,-2.8,.4,1.7],[3.4,2.8,.4,1.7],[-.9,0,.4,1.2,'hay']],sw:[[-3.2,-3.7,0],[-3.2,3.7,0]],gates:[[3.4,0,.16,1.1,0]]},
   {name:'Four Corners',say:['Each plate opens the corner across from it.','A bird with time left can carry twice.'],need:3,nest:[0,-2.4],hen:[0,2.4],seeds:[[-6.4,-3.4],[6.4,-3.4],[0,3.9]],walls:[[-5.2,-1.6,2.3,.35],[5.2,-1.6,2.3,.35],[-3.2,1.7,.4,.9,'hay'],[3.2,1.7,.4,.9,'hay']],sw:[[6.4,3.4,0],[-6.4,3.4,1]],gates:[[-2.9,-3.1,.16,1.4,0],[2.9,-3.1,.16,1.4,1]]},
   {name:'The Party',say:['Five of you. One of her. Seems fair.','Four seeds. Use everything you know.'],need:4,nest:[-4.6,0],hen:[3.5,0],seeds:[[1.4,-3],[3,-3.5],[1.4,3],[3,3.5]],walls:[[-1.6,-2.8,.4,1.7],[-1.6,2.8,.4,1.7],[1.9,0,.45,1.1,'table'],[6,-1.7,1.5,.35],[6,1.7,1.5,.35]],sw:[[-3.6,3.6,0],[4.9,-3.6,1]],gates:[[-1.6,0,.16,1.1,0],[4.65,0,.16,1.35,1]]}
@@ -271,7 +271,7 @@ const Save=(()=>{
   return{d,put(){try{localStorage.setItem(K,JSON.stringify(d));}catch(e){}}};
 })();
 
-/* ===== SOUND: everything is synthesised. One turn = 16 beats at 96 BPM = 10 seconds, and every echo adds an instrument. ===== */
+/* ===== SOUND: everything is synthesised. One turn = 32 beats at 96 BPM = 20 seconds, and every echo adds an instrument. ===== */
 const Snd=(()=>{
   let ac=null,fx=null,mus=null,noise=null;
   function wake(){
@@ -313,20 +313,20 @@ const Snd=(()=>{
     rewind(){hiss(0,400,3200,.7,.35);tone(0,220,880,.65,.08);},
     win(){[392,494,587,784,988].forEach((f,i)=>tone(i*.09,f,f,.45,.2,'triangle'));}
   };
-  /* music: 32 eighth notes, chords G Em C D */
+  /* music: 64 eighth notes, chords G Em C D twice */
   const N=m=>440*Math.pow(2,(m-69)/12),line=s=>s.trim().split(/\s+/).map(x=>x==='.'?0:+x);
-  const MEL=line('74 . 71 74 . 79 . 76   76 . 71 76 . 74 71 .   76 . 72 76 . 79 . 76   74 . 69 74 . 78 76 74');
+  const MEL=line('74 . 71 74 . 79 . 76   76 . 71 76 . 74 71 .   76 . 72 76 . 79 . 76   74 . 69 74 . 78 76 74   79 . 78 79 . 74 . 71   76 . 79 76 . 71 . 74   72 . 76 79 . 76 . 72   74 . 78 81 . 78 74 .');
   const FLU=line('. . . . . . . .   . . 83 . 81 . 79 .   . . . . . . . .   . . 81 . 78 . 81 .');
   const ROOT=[43,40,36,38],CH=[[67,71,74],[64,67,71],[64,67,72],[66,69,74]];
   let key='',base=0,step=0,E=.3125;
   function emit(k,t,kind,n,chase){
-    const b=k>>3,i=k&7,o={abs:1,bus:mus},pad=g=>CH[b].forEach((m,j)=>{tone(t,N(m-12),N(m-12),E*8.4,g,'triangle',{...o,at:.5,hold:1,lp:900,det:j*4-4});});
+    const b=k>>3&3,i=k&7,o={abs:1,bus:mus},pad=g=>CH[b].forEach((m,j)=>{tone(t,N(m-12),N(m-12),E*8.4,g,'triangle',{...o,at:.5,hold:1,lp:900,det:j*4-4});});
     if(kind==='ready'){if(i===0)pad(.05);return;}
     if(MEL[k]){tone(t,N(MEL[k]),N(MEL[k]),.26,.17,'triangle',o);tone(t,N(MEL[k]+12),N(MEL[k]+12),.1,.05,'sine',o);}
     if(n>1&&(i===0||i===4||i===6&&b&1)){const f=N(ROOT[b]+(i===4?19:12));tone(t,f,f,.42,.24,'triangle',{...o,lp:700});}
     if(n>2){if(i&1)hiss(t,7000,7000,.05,.1,{...o,at:.004,q:.8});if(i===2||i===6)tone(t,820,640,.06,.15,'triangle',o);}
     if(n>3&&i===0)pad(.055);
-    if(n>4&&FLU[k])tone(t,N(FLU[k]),N(FLU[k]),E*1.9,.085,'sine',{...o,at:.05,hold:1,vib:1});
+    if(n>4&&FLU[k&31])tone(t,N(FLU[k&31]),N(FLU[k&31]),E*1.9,.085,'sine',{...o,at:.05,hold:1,vib:1});
     if(chase&&!(i&1)){const f=N(ROOT[b]+(i&2?19:12));tone(t,f*1.02,f,.13,.13,'sawtooth',{...o,lp:520});}
     if(kind==='party'&&(i===2||i===6))hiss(t,1700,1500,.11,.26,{...o,at:.004,q:.9});
   }
@@ -336,7 +336,7 @@ const Snd=(()=>{
     if(kind!==key){key=kind;E=kind==='party'?.25:.3125;base=now+.03-(at||0);step=Math.ceil((at||0)/E);mus.gain.cancelScheduledValues(now);mus.gain.setTargetAtTime(.45,now,.02);}
     if(at!==null&&Math.abs(now-at-base)>.07){base=now-at;step=Math.max(step,Math.ceil(at/E));if((step-1)*E>at)step=Math.ceil(at/E);}
     if(base+step*E<now-.5){step=0;base=now;}
-    while(base+step*E<now+.12){emit(step&31,Math.max(now,base+step*E+(kind==='party'&&step&1?.05:0)),kind,n,chase);step++;}
+    while(base+step*E<now+.12){emit(step&63,Math.max(now,base+step*E+(kind==='party'&&step&1?.05:0)),kind,n,chase);step++;}
   }
   document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend().catch(()=>{}):Save.d.sound&&ac.resume().catch(()=>{});});
   return{wake,music,play(k){if(live()&&FX[k])FX[k]();},beat(t){return key==='party'?Math.max(0,(ac.currentTime-base)/.5):t*2;},cut(){key='';},
@@ -570,12 +570,12 @@ if(Gfx)(()=>{
   const next=()=>{if(!Save.d.best[Save.d.at])return Save.d.at;const i=LEVELS.findIndex((_,i)=>!Save.d.best[i]);return i<0?0:i;},open=i=>i===0||Save.d.best[i]>0||Save.d.best[i-1]>0||i<=Save.d.skip;
   const birds=n=>n+(n===1?' sparrow':' sparrows');
   const SCREENS={
-    title:()=>`<h1>Sparrow<span>Echo</span></h1><p>Ten seconds. One hungry sparrow. Team up with your past selves.</p><div class="row">${btn('play',Save.d.at||Save.d.best.some(Boolean)?'Continue':'Play','main')}${btn('levels','Levels')}${btn('about','How AI made this')}</div>`,
+    title:()=>`<h1>Sparrow<span>Echo</span></h1><p>Twenty seconds. One hungry sparrow. Team up with your past selves.</p><div class="row">${btn('play',Save.d.at||Save.d.best.some(Boolean)?'Continue':'Play','main')}${btn('levels','Levels')}${btn('about','How AI made this')}</div>`,
     levels:()=>`<h2>Levels</h2><div id="grid">${LEVELS.map((l,i)=>`<button data-go="level" data-i="${i}" class="${Save.d.best[i]?'won':''}" ${open(i)?'':'disabled'}><b>${l.no}</b>${l.name}<span>${Save.d.best[i]?birds(Save.d.best[i]):open(i)?'Not cleared':'Locked'}</span></button>`).join('')}</div><div class="row">${btn('back','Back')}</div>`,
-    about:()=>`<h2>How AI made this</h2><ul><li><b>I wrote the brief.</b>The story, the ten-second echo rule, the hen who chases the loudest bird, and the ten-level curve.</li><li><b>Documents came before code.</b>The AI first wrote four short plans: story, gameplay, music and graphics.</li><li><b>I set the order.</b>WebGL2, one playable level first, then the full game.</li><li><b>An AI coding assistant built it all.</b>Rules, 3D shapes, text, music and sounds are code. Nothing was imported.</li><li><b>It tested its own yards.</b>A search bot beat level 2 with a single bird, so the yard and the hen were changed. Scripted birds have cleared all ten levels.</li></ul><div class="row">${btn('back','Back','main')}</div>`,
+    about:()=>`<h2>How AI made this</h2><ul><li><b>I wrote the brief.</b>The story, the echo rule, the hen who chases the loudest bird, and the ten-level curve.</li><li><b>Documents came before code.</b>The AI first wrote four short plans: story, gameplay, music and graphics.</li><li><b>I set the order.</b>WebGL2, one playable level first, then the full game.</li><li><b>I made it kinder.</b>Turns doubled to twenty seconds and the hen lost a quarter of her speed, so more people can finish.</li><li><b>An AI coding assistant built it all.</b>Rules, 3D shapes, text, music and sounds are code. Nothing was imported.</li><li><b>It tested its own yards.</b>A search bot beat some levels with a single bird, so those yards were changed. Scripted birds have cleared all ten.</li></ul><div class="row">${btn('back','Back','main')}</div>`,
     pause:()=>`<h2>Paused</h2><div class="row">${btn('resume','Resume','main')}</div><div class="row">${btn('again','Restart level')}${L.no<LEVELS.length?btn('skip','Skip level'):''}${btn('levels','Levels')}${btn('home','Main menu')}</div><div class="row">${snd()}</div>`,
     clear:()=>`<h2>Level clear!</h2><p>${birds(echoes.length+1)} made it work${Save.d.best[L.no-1]<echoes.length+1?`. Your best is ${Save.d.best[L.no-1]}`:''}.</p><div class="row">${btn('next','Next level','main')}${btn('again','Play again')}</div>`,
-    party:()=>`<h2>Best party in ten seconds.</h2><p>She only ever wanted guests. Thanks for playing!</p><div class="row">${btn('home','Main menu','main')}${btn('levels','Levels')}</div>`
+    party:()=>`<h2>Best party in twenty seconds.</h2><p>She only ever wanted guests. Thanks for playing!</p><div class="row">${btn('home','Main menu','main')}${btn('levels','Levels')}</div>`
   };
   function show(k){ui=k;release();P.className=k;P.hidden=!k;P.innerHTML=k?`<div class="card">${SCREENS[k]()}</div>`:'';if(k){const b=P.querySelector('.main')||P.querySelector('button:not(:disabled)');if(b)b.focus({preventScroll:true});}}
   let fading=false;
@@ -775,7 +775,7 @@ if(Gfx)(()=>{
       if(mode==='play'){acc=Math.min(acc+dt,.1);while(acc>=Sim.DT&&mode==='play'){tick();acc-=Sim.DT;}if(mode==='play')tf=clamp(S.t-1+acc/Sim.DT,0,S.t);}
       else if(mode==='rewind'){rewT+=dt/.7;const u=Math.min(1,rewT);tf=rewFrom*(1-u*u*(3-2*u));if(u>=1)start();}
       else if(mode==='win'){if(ui==='clear'){loop+=dt*60;tf=loop%(S.t+50);if(tf>S.t)tf=S.t;}else tf=S.t;}      // the winning turn plays on behind the card
-      const left=mode==='ready'?10:(Sim.TURN-tf)/60;$('fill').style.transform=`scaleX(${left/10})`;$('sec').textContent=left.toFixed(1);$('clock').className=left<=3?'late':'';
+      const left=mode==='ready'?Sim.TURN/60:(Sim.TURN-tf)/60;$('fill').style.transform=`scaleX(${left*60/Sim.TURN})`;$('sec').textContent=left.toFixed(1);$('clock').className=left<=3?'late':'';
     }
     if(view==='party')Snd.music('party',null,5,false);
     else if(view==='title')Snd.music('menu',null,3,false);

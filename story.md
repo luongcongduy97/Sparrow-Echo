@@ -1,11 +1,11 @@
 # Cốt truyện
 
-**Một câu:** Chú chim sẻ quá nhỏ để thắng Gà Mái Béo một mình, nên chú rủ chính mình của mười giây trước đi cùng.
+**Một câu:** Chú chim sẻ quá nhỏ để thắng Gà Mái Béo một mình, nên chú rủ chính mình của hai mươi giây trước đi cùng.
 
 ## Bối cảnh
 Buổi chiều cuối thu ở một sân trại nhỏ. Tổ của Sparrow có mấy cái miệng đói. Cả sân chỉ còn một nơi có hạt: đống hạt của Fat Hen, và Fat Hen thì không bao giờ rời mắt khỏi nó.
 
-Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết mười giây, buổi chiều quay lại từ đầu, và chú sẻ của lượt trước vẫn còn đó, làm lại y hệt những gì đã làm. Sparrow gọi chúng là tiếng vọng.
+Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết hai mươi giây, buổi chiều quay lại từ đầu, và chú sẻ của lượt trước vẫn còn đó, làm lại y hệt những gì đã làm. Sparrow gọi chúng là tiếng vọng.
 
 ## Nhân vật
 - **Sparrow** (người chơi): nhỏ, nhanh, lì. Không nói, chỉ kêu chíp.
@@ -22,7 +22,7 @@ Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết 
 | 10 | Buổi tối, bàn tiệc đã bày sẵn. Năm Sparrow vào tận nơi. |
 
 ## Kết
-Hạt cuối cùng về tổ, thời gian không quay lại nữa. Fat Hen nhìn năm con sẻ nhảy quanh mình, nhận ra cuối cùng cũng có khách, và chị nhảy múa giữa mưa hạt. Dòng cuối: *"Best party in ten seconds. She only ever wanted guests."*
+Hạt cuối cùng về tổ, thời gian không quay lại nữa. Fat Hen nhìn năm con sẻ nhảy quanh mình, nhận ra cuối cùng cũng có khách, và chị nhảy múa giữa mưa hạt. Dòng cuối: *"Best party in twenty seconds. She only ever wanted guests."*
 
 ## Cách kể
 - Không có đoạn hội thoại dài. Mỗi màn một câu tiếng Anh ngắn, tối đa 12 từ.
@@ -31,6 +31,6 @@ Hạt cuối cùng về tổ, thời gian không quay lại nữa. Fat Hen nhìn
 
 Câu mẫu:
 - Màn 1: *"She's asleep. Take one. Quietly."*
-- Màn 2: *"That blue bird is you, ten seconds ago."*
+- Màn 2: *"That blue bird is you, twenty seconds ago."*
 - Màn 4: *"Someone has to hold the door. Someone is you."*
 - Màn 10: *"Five of you. One of her. Seems fair."*

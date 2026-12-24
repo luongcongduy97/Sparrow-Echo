@@ -1,6 +1,6 @@
 # Âm nhạc
 
-**Ý chính:** một lượt chơi dài đúng một vòng nhạc. 96 nhịp/phút, 4 ô nhịp 4/4 = 16 phách = **10 giây**. Đồng hồ của màn chơi chính là bản nhạc.
+**Ý chính:** một lượt chơi dài đúng một bài nhạc. 96 nhịp/phút, 8 ô nhịp 4/4 = 32 phách = **20 giây**. Nửa sau có giai điệu khác nửa đầu, nên nghe là biết đã qua 10 giây. Đồng hồ của màn chơi chính là bản nhạc.
 
 ## Nhạc nền lớn lên theo bầy sẻ
 Mỗi tiếng vọng thêm một bè. Lượt đầu chỉ có một nhạc cụ, đủ 5 sẻ thì thành cả ban nhạc.
