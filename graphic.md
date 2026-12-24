@@ -50,6 +50,15 @@ Chỉ để nhìn, không ảnh hưởng luật chơi. Ý nghĩa nằm trong `st
 - **Cảnh sau màn 7** (khoảng 9,5 giây, chỉ lần đầu): máy quay đi từ gà ngồi sau cổng, tới vỏ trứng, tới vạch trên vách.
 - **Màn 10:** trong tổ chỉ còn hai chim non.
 
+## Đoạn kết
+Khối THE ENDING trong `index.html`. Mỗi cảnh có thời lượng, góc máy và phần diễn riêng, vẽ bằng chính các model của game.
+
+- Vị trí nhân vật tính theo trái phải và gần xa trên màn hình, nên máy dọc và máy ngang ra cùng một bố cục.
+- **Đêm cuối:** sân màn 10, máy quay thấp. Đồng hồ đứng một mình ở trên, qua số 0 thì thanh chuyển xanh và đầy dần.
+- **Mười bức ký ức:** một sân riêng, mỗi bức một buổi sáng tối khác nhau, chuyển bằng lớp phủ màu kem.
+- Mắt Fat Hen trong đoạn kết có mí xếch lên, ngược với lúc giận.
+- Máy bật "giảm chuyển động" thì máy quay nhảy thẳng tới góc mới, không lướt.
+
 ## Hoạt ảnh
 Mọi khớp là một lò xo giảm chấn đuổi theo mục tiêu (hàm `spr`, bước ẩn nên ổn định ở mọi tốc độ khung hình). Phần hình chỉ đọc kết quả mô phỏng, không bao giờ ghi ngược lại.
 

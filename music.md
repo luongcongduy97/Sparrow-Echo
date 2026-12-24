@@ -20,6 +20,7 @@ Mỗi tiếng vọng thêm một bè. Lượt đầu chỉ có một nhạc cụ
 - Màn kết: cùng giai điệu, đủ 5 bè, nhanh lên 120 nhịp/phút, có vỗ tay. Fat Hen nhảy theo đúng phách.
 - Màn 10: bè kèn đuổi vang từ giây đầu.
 - Cảnh sau màn 7: Fat Hen ngân một mình giai điệu chính, chậm và thấp hơn một quãng tám. Những ô nhịp sáo thường đáp thì để trống, chỉ còn một nốt trầm.
+- Đoạn kết: chỉ còn một nốt trầm khi máy quay đi theo sợi chỉ. Chị đếm thì có tiếng ngân như sau màn 7, vẫn thiếu câu đáp. Từ lúc "Found you", sáo đáp vào đúng những ô nhịp trống và giữ nguyên tới hết.
 - Menu: 3 bè đầu, phát lặp.
 
 ## Tiếng động
@@ -34,6 +35,9 @@ Mỗi tiếng vọng thêm một bè. Lượt đầu chỉ có một nhạc cụ
 | 3 giây cuối | Mõ gỗ nhỏ mỗi giây |
 | Quay lại thời gian | Tiếng gió quét ngược |
 | Qua màn | Hợp âm rải Sol trưởng |
+| Chim non kêu | Như tiếng sẻ nhưng cao hơn, cũng có đuôi "bok" |
+| Sợi chỉ rơi | Tiếng trượt xuống, nhẹ |
+| "Found you" | Bốn nốt đi lên, ngân dài |
 
 ## Quy tắc
 - Tổng hợp hoàn toàn bằng Web Audio, không có file âm thanh.

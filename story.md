@@ -10,7 +10,7 @@ Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết 
 ## Nhân vật
 - **Sparrow** (người chơi): nhỏ, nhanh, lì. Không nói, chỉ kêu chíp.
 - **Tiếng vọng:** chính Sparrow ở các lượt trước. Trong mờ, mỗi con một màu và một số. Chúng không biết sửa sai, chỉ biết giữ lời.
-- **Fat Hen:** to, nặng đà, thính tai. Không ác. Chị giữ hạt vì đã chuẩn bị một bữa tiệc mà không ai tới.
+- **Fat Hen:** to, nặng đà, thính tai. Không ác. Người chơi sẽ tưởng chị tham ăn, rồi cô đơn, rồi đáng sợ, trước khi biết chị là ai.
 
 ## Diễn biến
 | Màn | Chuyện xảy ra |
@@ -22,10 +22,10 @@ Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết 
 | 10 | Buổi tối, bàn tiệc đã bày sẵn. Năm Sparrow vào tận nơi. |
 
 ## Kết
-Hạt cuối cùng về tổ, thời gian không quay lại nữa. Fat Hen nhìn năm con sẻ nhảy quanh mình, nhận ra cuối cùng cũng có khách, và chị nhảy múa giữa mưa hạt. Dòng cuối: *"Best party in twenty seconds. She only ever wanted guests."*
+Hạt cuối cùng về tổ, chuông sắp rung, và người giật chuông hóa ra là Fat Hen. Chị từng ấp và nuôi Sparrow. Hai mươi giây là số chị đếm khi hai mẹ con chơi trốn tìm. Chị nhả sợi chỉ, thời gian lần đầu đi tiếp, và người chơi chỉ còn một việc: gọi chị. Dòng cuối: *"She never wanted guests. She wanted you home."*
 
 ## Manh mối
-Mỗi màn cài vài chi tiết lạ và một câu ký ức không ký tên trên bảng qua màn, chuẩn bị cho cái kết mới trong `story-v2.md`. Cái kết ở trên vẫn là cái kết đang chơi, chỉ thêm chim non thứ ba bình an bên chị gà.
+Mỗi màn cài vài chi tiết lạ và một câu ký ức không ký tên trên bảng qua màn, để cái kết đọc lại được từ đầu. Kịch bản từng cảnh và bảng giải mã nằm trong `story-v2.md`.
 
 ## Cách kể
 - Không có đoạn hội thoại dài. Mỗi màn một câu tiếng Anh ngắn, tối đa 12 từ.

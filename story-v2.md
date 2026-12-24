@@ -1,6 +1,6 @@
 # Cốt truyện mở rộng: Đếm đến hai mươi
 
-**Đã có trong game:** câu ký ức và manh mối của 10 màn (mục 5). **Chưa làm:** cú lật và đoạn kết (mục 6, 7), nên game vẫn dùng cái kết trong `story.md`.
+Kịch bản đầy đủ của bản đang chơi. `story.md` là bản tóm tắt.
 
 **Một câu:** Chú sẻ tưởng mình đang đi ăn trộm của một con gà. Thật ra chú đang về nhà.
 
@@ -107,19 +107,19 @@ Cái nhìn của người chơi về chị gà đổi bốn lần: **kẻ giữ 
 
 ## 6. Cú lật (ngay khi hạt thứ tư về tổ)
 
-1. **Sợi chỉ.** Chuông sắp rung. Máy quay đi dọc sợi chỉ, qua sân, tới **mỏ của Fat Hen**. Lần nào cũng là chị.
-2. **Dưới cánh.** Chim non thứ ba ngủ ấm trong đó, mỏ dính vụn bánh. Nó lò dò theo mùi bánh, và chị lại ủ một đứa nhỏ đi lạc, như đã từng.
-3. **Buông.** Chị quay đôi mắt đục về phía tổ, mở mỏ, sợi chỉ rơi xuống. Đồng hồ chạy tới 20.0 rồi **20.1, 20.2**. Lần đầu tiên thời gian đi tiếp. Muốn đi thì đi.
-4. **Đoạn chơi cuối.** Chị quay về bàn, nhắm mắt, đếm: *"One. Two. Three."* Không đuổi, không mục tiêu, không thời hạn. Chỉ còn nút PECK.
-5. **Gọi.** Người chơi bấm: chíp... **bok**. Chim non trong tổ đáp: chíp... bok. Đứa dưới cánh chị tỉnh giấc: chíp... bok. Nó học từ chú, chú học từ chị. Chị ngừng đếm: *"Found you."* Lần đầu chú hiểu được chị nói.
-6. **Đọc lại.** Chín mảnh ký ức hiện lại, lần này kèm hình: quả trứng trong rơm, con sẻ tí hon bới đất cạnh chị, chị nhắm mắt đếm, cánh cổng đóng, cổng mở toang lúc sáng, chị bày tách mỗi mùa thu. Câu cuối: *"She knew you from your very first chirp."*
-7. **Tiệc.** Năm sẻ, năm tách. Sáo đáp trọn bài hát ru, nhịp nhanh lên, chị nhảy giữa mưa hạt. Vạch thứ năm trên vách không cần gạch nữa.
+1. **Sợi chỉ.** *"The thread is tight. The bell will ring."* Máy quay đi dọc sợi chỉ, qua sân, tới **mỏ của Fat Hen**. *"It was always her."*
+2. **Dưới cánh.** Chị nhấc cánh: chim non thứ ba ngủ ấm trong đó, quanh chân là vụn bánh. *"Safe. Warm. Full of cake."* Nó lò dò theo mùi bánh, và chị lại ủ một đứa nhỏ đi lạc, như đã từng.
+3. **Buông.** Đồng hồ đứng ở 0.1. Chị mở mỏ, sợi chỉ rơi xuống, đồng hồ chạy qua 0 rồi **+0.1, +0.2**. *"Twenty seconds. And then one more."* Lần đầu tiên thời gian đi tiếp. Muốn đi thì đi.
+4. **Đoạn chơi cuối.** Chị nhắm mắt đếm: *"One." "Two." "Three."* Không đuổi, không mục tiêu, không thời hạn. Chỉ còn nút PECK. Đếm tới bốn mà người chơi chưa bấm thì có gợi ý *"Call to her."*
+5. **Gọi.** Người chơi bấm: chíp... **bok**. Chim non trong tổ đáp: chíp... bok. Đứa dưới cánh chị tỉnh giấc: chíp... bok. Nó học từ chú, chú học từ chị. Chị ngừng đếm: *"Found you."* Lần đầu chú hiểu được chị nói. Năm sẻ bay tới, và chị ngửa cổ cười, đúng điệu cười mỗi lần bắt được sẻ.
+6. **Đọc lại.** Chín mảnh ký ức hiện lại, lần này kèm hình: con sẻ tí hon dưới cánh chị cạnh vỏ trứng, hai mẹ con cùng bới đất, nó đứng kêu trên kiện rơm, chị nhắm mắt đếm còn nó ló đầu sau rơm, đống hạt cao hơn nó, chị chạy tới trong đêm, cánh cổng đóng rồi mở toang lúc sáng, chị chạy ra rào vì một tiếng chíp, chị ngồi nghe tổ của chú từ xa. Bức thứ mười: màn 1, chị giả vờ ngủ và hé một mắt nhìn chú. *"She knew you from your very first chirp."*
+7. **Tiệc.** Năm sẻ, năm tách, ba chim non cùng nhảy quanh chị.
 
 Dòng kết: *"She never wanted guests. She wanted you home."*
 
-## 7. Đoạn sau cùng
+## 7. Đoạn sau cùng (nút Next autumn)
 
-Mùa thu năm sau. Một chim non của Sparrow đậu trên rào, lần đầu nhìn ra ngoài. Chú ngậm lấy sợi chỉ, chỉ cần giật là có thêm hai mươi giây. Chú nhìn rất lâu, rồi **nhả ra**, quay lại bàn và đặt thêm một cái tách nhỏ.
+*"Next autumn."* Một chim non của Sparrow đậu trên rào, lần đầu nhìn ra ngoài. Chú đang ngậm sợi chỉ. *"Twenty more seconds. One small pull."* Chú quay nhìn con rất lâu, rồi **nhả ra**. Nó bay qua rào. Chú về bàn, và trên bàn có thêm một cái tách nhỏ màu vàng.
 
 *"Go on. I'll keep it warm."*
 
@@ -142,16 +142,8 @@ Mùa thu năm sau. Một chim non của Sparrow đậu trên rào, lần đầu 
 | Vỏ trứng và bốn vạch | Chiến tích kẻ săn mồi | Vỏ trứng của chú và những mùa thu chờ đợi |
 | Bè sáo chỉ có khi đủ 5 sẻ | Nhạc lớn dần | Bài hát ru cần có người đáp |
 
-## 9. Đưa vào game
+## 9. Trong game
 
-Toàn bộ là phần kể, hình và tiếng. Luật chơi, mô phỏng và 10 sân giữ nguyên.
-
-| Việc | Trạng thái |
-|---|---|
-| Câu ký ức trên bảng qua màn, nút Memories trong Levels để đọc lại (kể cả màn đã Skip) | Xong |
-| Đuôi "bok" trong tiếng kêu, lông trong tổ, con số trong chữ Z, sẻ bới đất | Xong |
-| Sợi chỉ, bàn tiệc ngoài rào, hai chim non ở màn 10 | Xong |
-| Cảnh chuồng gà ở màn 7 (vỏ trứng, vạch, gà ngân nga) | Xong |
-| Đoạn kết: đi theo sợi chỉ, đồng hồ quá 20, đoạn chơi gọi, đọc lại, đoạn sau cùng | Chưa |
-
-Trong lúc chờ đoạn kết mới, màn tiệc cho chim non thứ ba nhảy bên cạnh chị và ghi *"Your little one is safe."*, để chuyện chim non mất tích không bị bỏ lửng. Khi làm mục 6 thì thay chỗ này.
+- Toàn bộ là phần kể, hình và tiếng. Luật chơi, mô phỏng và 10 sân giữ nguyên.
+- Đoạn kết diễn mỗi lần thắng màn 10. Nút Skip hoặc phím Esc bỏ qua, chạm hoặc Space lật nhanh từng bức ký ức.
+- Đã thắng màn 10 thì trong Levels → Memories có nút **Watch the ending** để xem lại.
