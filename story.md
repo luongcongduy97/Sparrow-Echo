@@ -1,0 +1,36 @@
+# Cốt truyện
+
+**Một câu:** Chú chim sẻ quá nhỏ để thắng Gà Mái Béo một mình, nên chú rủ chính mình của mười giây trước đi cùng.
+
+## Bối cảnh
+Buổi chiều cuối thu ở một sân trại nhỏ. Tổ của Sparrow có mấy cái miệng đói. Cả sân chỉ còn một nơi có hạt: đống hạt của Fat Hen, và Fat Hen thì không bao giờ rời mắt khỏi nó.
+
+Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết mười giây, buổi chiều quay lại từ đầu, và chú sẻ của lượt trước vẫn còn đó, làm lại y hệt những gì đã làm. Sparrow gọi chúng là tiếng vọng.
+
+## Nhân vật
+- **Sparrow** (người chơi): nhỏ, nhanh, lì. Không nói, chỉ kêu chíp.
+- **Tiếng vọng:** chính Sparrow ở các lượt trước. Trong mờ, mỗi con một màu và một số. Chúng không biết sửa sai, chỉ biết giữ lời.
+- **Fat Hen:** to, nặng đà, thính tai. Không ác. Chị giữ hạt vì đã chuẩn bị một bữa tiệc mà không ai tới.
+
+## Diễn biến
+| Màn | Chuyện xảy ra |
+|---|---|
+| 1 | Gà ngủ. Sparrow lấy được hạt đầu tiên. |
+| 2-3 | Gà tỉnh. Sparrow phát hiện chuông và tiếng vọng. |
+| 4-7 | Gà đóng cổng rào. Bầy sẻ một-mình học cách giữ cửa cho nhau. |
+| 8-9 | Gà canh rất gắt. Cả bầy phải đúng nhịp từng giây. |
+| 10 | Năm Sparrow vào tận bàn tiệc. Gà thua. |
+
+## Kết
+Hạt cuối cùng về tổ, chuông không quay lại nữa. Fat Hen nhìn năm con sẻ nhảy quanh sân, nhận ra cuối cùng cũng có khách, và chị nhảy múa. Các tiếng vọng tan dần thành hạt rơi xuống tổ. Dòng cuối: *"Best party in ten seconds."*
+
+## Cách kể
+- Không có đoạn hội thoại dài. Mỗi màn một câu tiếng Anh ngắn, tối đa 12 từ.
+- Luật chơi được dạy bằng màn chơi, câu chữ chỉ gọi tên điều người chơi vừa thấy.
+- Giọng ấm, hơi tinh nghịch. Không có cảnh đau hay chết: sẻ bị bắt chỉ ngồi chóng mặt tới khi chuông ngân.
+
+Câu mẫu:
+- Màn 1: *"She's asleep. Take one. Quietly."*
+- Màn 2: *"That blue bird is you, ten seconds ago."*
+- Màn 4: *"Someone has to hold the door. Someone is you."*
+- Màn 10: *"Five of you. One of her. Seems fair."*
