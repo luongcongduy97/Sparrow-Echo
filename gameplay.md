@@ -31,7 +31,7 @@ Game dành cho nhiều người chơi, nên lượt dài 20 giây và gà chậm
 | Tạm dừng | Esc hoặc P | Nút Pause |
 | Tắt tiếng | M | Trong Pause |
 
-Rời cửa sổ thì game tự dừng. Pause có nút Skip level cho người bị kẹt. Tiến trình và số sẻ ít nhất mỗi màn được lưu trong máy.
+Rời cửa sổ thì game tự dừng. Pause có nút Skip level cho người bị kẹt và nút Graphics để đổi mức hình ảnh (Auto, Low, Medium, High). Tiến trình và số sẻ ít nhất mỗi màn được lưu trong máy.
 
 ## 10 màn
 | # | Tên | Dạy hoặc thử thách | Hạt | Sẻ trong lời giải mẫu |
@@ -48,7 +48,7 @@ Rời cửa sổ thì game tự dừng. Pause có nút Skip level cho người b
 | 10 | The Party | Dùng tất cả. Gà thua và nhảy múa. | 4 | 5 |
 
 ## Kỹ thuật mô phỏng
-- 60 bước mỗi giây, mỗi lượt đúng 1200 bước. Phần vẽ chỉ nội suy, không ảnh hưởng kết quả.
+- 60 bước mỗi giây, mỗi lượt đúng 1200 bước. Phần vẽ, hiệu ứng và vật lý của khung cảnh chỉ đọc trạng thái, không ảnh hưởng kết quả.
 - Không dùng số ngẫu nhiên. Luật chơi chỉ dùng cộng, trừ, nhân, chia, căn bậc hai, nên mọi trình duyệt cho cùng kết quả.
 - Mỗi bước ghi một số nguyên: hướng bay và nút mổ. Tiếng vọng phát lại đúng dãy số đó.
 - Mỗi màn phải có một chuỗi thao tác chạy tự động chứng minh qua được.
