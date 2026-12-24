@@ -1170,8 +1170,8 @@ if(Gfx)(()=>{
   const glow=(x,y,z,r,c,k)=>{if(nl>11||k<.01)return;PL.set([x,y,z,r],nl*4);PC.set([c[0]*c[0]*k,c[1]*c[1]*k,c[2]*c[2]*k],nl++*3);};
   const vis=(a,i)=>a[i]||(a[i]={});
   function drawGame(){
-    sample(tf);
-    const me=echoes.length,hx=now[HB],hz=now[HB+1],tg=now[HB+5]-1,zz=now[HB+8],n=S.birds.length,ear=spr(V.h.q||(V.h.q={}),'ear',zz?Sim.DOZE[1]:Sim.HEAR[1],8,.6),night=L.mood>1,mk=me*BF,mx=now[mk],mz=now[mk+1],hy=Math.atan2(now[HB+2],now[HB+3]);
+    sample(tf);      // the player's bird is the last on the field. While time runs back it may already be an echo (Done), or the echo list may be one short (Undo)
+    const n=S.birds.length,me=n-1,solo=echoes.length<n,hx=now[HB],hz=now[HB+1],tg=now[HB+5]-1,zz=now[HB+8],ear=spr(V.h.q||(V.h.q={}),'ear',zz?Sim.DOZE[1]:Sim.HEAR[1],8,.6),night=L.mood>1,mk=me*BF,mx=now[mk],mz=now[mk+1],hy=Math.atan2(now[HB+2],now[HB+3]);
     V.home=Math.max(0,V.home-fdt*1.1);
     glow(L.nest[0],1.9,L.nest[1],4.2,C.glow,V.home*V.home*.42);if(night)glow(mx,1,mz,2.4,C.glow,.42);
     flat(6,hx,hz,.03,ear,ear,0,tg>=0?mix(C.wood,C.red,.45):C.wood,.60,.024);
@@ -1193,7 +1193,7 @@ if(Gfx)(()=>{
     /* a call: rings race over the grass and bend it */
     V.calls=V.calls.filter(c=>(c.t+=fdt)<.85);for(const c of V.calls)turf.ring(c.x,c.z,.3+c.t*8,.7,(1-c.t/.85)*1.5);
     for(let i=0;i<n;i++){
-      const k=i*BF,x=now[k],z=now[k+1],air=now[k+4],out=now[k+6],call=now[k+8],mine=i===me,d=Math.hypot(x-L.nest[0],z-L.nest[1]),y=.2*clamp((1.2-d)/.3,0,1),v=vis(V.b,i),hd=Math.hypot(x-hx,z-hz);
+      const k=i*BF,x=now[k],z=now[k+1],air=now[k+4],out=now[k+6],call=now[k+8],mine=i===me&&solo,d=Math.hypot(x-L.nest[0],z-L.nest[1]),y=.2*clamp((1.2-d)/.3,0,1),v=vis(V.b,i),hd=Math.hypot(x-hx,z-hz);
       const c=mine?C.white:ECHOC[i],bt=1+.05*Math.sin(time*4+i);flat(1,x,z,y+.045,.62,.62,0,mine?C.ink:mix(ECHOC[i],C.ink,.35),mine?.30:.34);flat(2,x,z,y+.055,.47*bt,.47*bt,0,c,.95,.085,1.15);
       if(call>0){const u=1-call/Sim.CALL;for(const o of[0,.16,.32]){const w=(u-o)/(1-o);if(w>0)flat(5,x,z,.06,.4+w*6,.4+w*6,0,c,Math.pow(1-w,1.4)*.85,.045*(1-w)+.012,1.3);}}
       const tip=bird(mine?'O':'G',v,x,y,z,Math.atan2(now[k+2],now[k+3]),air,{peck:now[k+7],out,call,carry:now[k+5]>0,tint:mine?null:ECHOC[i],a:.84,look:!zz&&hd<3?Math.atan2(hx-x,hz-z):undefined});
@@ -1259,7 +1259,7 @@ if(Gfx)(()=>{
     fdt=Math.min(dt,.05);nl=0;Gfx.clear('O');Gfx.clear('T');Gfx.clear('G');const Q=view==='game'?L:STAGE,M=MOOD[Q.mood];
     const wa=.32+Math.sin(time*.11)*.35,ws=(calm?.3:.62)+.2*Math.sin(time*.23);wind[0]=Math.cos(wa)*ws;wind[1]=Math.sin(wa)*ws;
     /* camera: glides in when a yard opens, leans a little toward the player and the mouse, leans in for a win, shakes with squared trauma */
-    const c=V.cam,win=mode==='win'||view==='party',mb=echoes.length*BF,go=!calm,tx=view==='game'?(win?lerp(0,L.nest[0],.10):now[mb]*.022):0,tz=view==='game'?(win?lerp(0,L.nest[1],.10):now[mb+1]*.03):0;
+    const c=V.cam,win=mode==='win'||view==='party',mb=(S.birds.length-1)*BF,go=!calm,tx=view==='game'?(win?lerp(0,L.nest[0],.10):now[mb]*.022):0,tz=view==='game'?(win?lerp(0,L.nest[1],.10):now[mb+1]*.03):0;
     if(!c.z&&go)c.z=[1.13,0];const zoom=spr(c,'z',win?.955:1,win?2.4:3.4,1),free=view!=='game'||ui==='clear';V.trauma=Math.max(0,V.trauma-dt*1.7);const tr=V.trauma*V.trauma,j=(k,f)=>Math.sin(time*f+k)*.6+Math.sin(time*f*1.7+k*2.3)*.4;
     Gfx.view(cam.D*zoom,go?{yaw:spr(c,'y',(free?Math.sin(time*.22)*.05:0)+mouse.x*(free?.035:.008),2.5,1),pitch:spr(c,'p',(zoom-1)*.6+mouse.y*(free?-.02:-.005),2.5,1),x:spr(c,'x',tx,2.6,1)+tr*.14*j(0,61),z:spr(c,'w',tz,2.6,1)+tr*.14*j(4,53),roll:tr*.012*j(2,47)}:{});
     for(const l of lamps)glow(l.x,l.y-.2,l.z-l.k*.55,3.9,l.c,(l.f||1)*.85);
