@@ -1,6 +1,6 @@
 # Cốt truyện mở rộng: Đếm đến hai mươi
 
-Bản đề xuất, chưa đưa vào game. `story.md` vẫn mô tả bản đang chơi.
+**Đã có trong game:** câu ký ức và manh mối của 10 màn (mục 5). **Chưa làm:** cú lật và đoạn kết (mục 6, 7), nên game vẫn dùng cái kết trong `story.md`.
 
 **Một câu:** Chú sẻ tưởng mình đang đi ăn trộm của một con gà. Thật ra chú đang về nhà.
 
@@ -48,7 +48,7 @@ Cái nhìn của người chơi về chị gà đổi bốn lần: **kẻ giữ 
 
 **Màn 1 · First Crumb.** Gà ngủ, chú sẻ lấy hạt đầu tiên.
 - Trên sân: *"She's asleep. Take one. Quietly."*
-- Cài: tổ lót một chiếc lông kem viền mật ong, to hơn cả chim non. Lẫn trong chữ Z bay lên từ gà có một con số "17".
+- Cài: tổ lót một chiếc lông kem viền mật ong, to hơn cả chim non. Lẫn trong chữ Z bay lên từ gà là những con số vàng đếm dần từ 1 tới 20.
 - Ký ức: *"It was so small. It fit under one wing."*
 
 **Màn 2 · Two of Me.** Chuông rung lần đầu, con sẻ xanh xuất hiện.
@@ -68,7 +68,7 @@ Cái nhìn của người chơi về chị gà đổi bốn lần: **kẻ giữ 
 - Cài: công tắc bé xíu, vừa đúng chân sẻ. Gà ngủ, mỏ mấp máy như đang đếm.
 - Ký ức: *"I counted with my eyes shut. It hid."*
 
-**Màn 5 · Door and Dinner.** Ngoài rào thấy một bàn tiệc bày dở: một tách to, năm tách tí hon.
+**Màn 5 · Door and Dinner.** Ngoài góc rào thấy một bàn tiệc bày dở: một tách to, năm tách tí hon đúng năm màu của bầy sẻ. Bàn ở đó tới hết màn 9.
 - Trên sân: *"Same door. Now she is awake behind it."*
 - Cài: chị chạy nhanh hẳn lên khi sẻ ngậm hạt.
 - Ký ức: *"I always made too much. Just in case."*
@@ -83,7 +83,7 @@ Cái nhìn của người chơi về chị gà đổi bốn lần: **kẻ giữ 
 
 **Màn 7 · Hen House.** Người chơi gọi chị vào chuồng rồi nhốt lại.
 - Trên sân: *"Doors keep things in, too."*
-- Cảnh sau màn: chị ngồi trong chuồng, cổng đóng, và **không thử đẩy cửa**. Chị ngân đúng giai điệu nhạc nền, chừa trống những chỗ bè sáo thường đáp.
+- Cảnh sau màn (chỉ diễn lần đầu qua màn, bấm phím hoặc chạm để bỏ qua): chị ngồi trong chuồng, cổng đóng, và **không thử đẩy cửa**. Chị ngân đúng giai điệu nhạc nền, chừa trống những chỗ bè sáo thường đáp.
 - Máy quay lia vào ổ rơm của chị. Ở giữa là **một mảnh vỏ trứng sẻ lốm đốm**. Trên vách có **bốn vạch gạch, vạch thứ năm còn dở**. Nhạc tắt, chỉ còn một nốt trầm. Không có chữ giải thích.
 - Ký ức: *"One night I shut the door. By morning, it was gone."*
 - Người chơi nghĩ: chị ăn trứng sẻ, và mỗi vạch là một con chim chị đã bắt.
@@ -99,7 +99,7 @@ Cái nhìn của người chơi về chị gà đổi bốn lần: **kẻ giữ 
 - Trên sân: *"Each plate opens the corner across from it."*
 - Ký ức: *"It has little ones now. I can hear them."*
 - Lần đầu người chơi biết chắc giọng kể **không phải của chú sẻ**. Đặt cạnh cái vỏ trứng, câu này nghe như lời đe dọa.
-- Sau bảng qua màn: trời tối, trong tổ chỉ còn **hai** chim non.
+- Sang màn kế: trời tối, trong tổ chỉ còn **hai** chim non.
 
 **Màn 10 · The Party.** Giờ là đi cứu con.
 - Trên sân: *"One of them is gone."* rồi *"Five of you. One of her. Seems fair."*
@@ -142,14 +142,16 @@ Mùa thu năm sau. Một chim non của Sparrow đậu trên rào, lần đầu 
 | Vỏ trứng và bốn vạch | Chiến tích kẻ săn mồi | Vỏ trứng của chú và những mùa thu chờ đợi |
 | Bè sáo chỉ có khi đủ 5 sẻ | Nhạc lớn dần | Bài hát ru cần có người đáp |
 
-## 9. Nếu đưa vào game
+## 9. Đưa vào game
 
 Toàn bộ là phần kể, hình và tiếng. Luật chơi, mô phỏng và 10 sân giữ nguyên.
 
-| Việc | Cỡ |
+| Việc | Trạng thái |
 |---|---|
-| Câu ký ức trên bảng qua màn, mục đọc lại trong Levels (cho người bấm Skip level) | Nhỏ |
-| Đuôi "bok" trong tiếng kêu, lông trong tổ, con số trong chữ Z, gà bới đất | Nhỏ |
-| Sợi chỉ, bàn tiệc ngoài rào ở màn 5, hai chim non ở màn 10 | Vừa |
-| Cảnh chuồng gà ở màn 7 (vỏ trứng, vạch, gà ngân nga) | Vừa |
-| Đoạn kết: đi theo sợi chỉ, đồng hồ quá 20, đoạn chơi gọi, đọc lại, hậu credit | Lớn |
+| Câu ký ức trên bảng qua màn, nút Memories trong Levels để đọc lại (kể cả màn đã Skip) | Xong |
+| Đuôi "bok" trong tiếng kêu, lông trong tổ, con số trong chữ Z, sẻ bới đất | Xong |
+| Sợi chỉ, bàn tiệc ngoài rào, hai chim non ở màn 10 | Xong |
+| Cảnh chuồng gà ở màn 7 (vỏ trứng, vạch, gà ngân nga) | Xong |
+| Đoạn kết: đi theo sợi chỉ, đồng hồ quá 20, đoạn chơi gọi, đọc lại, đoạn sau cùng | Chưa |
+
+Trong lúc chờ đoạn kết mới, màn tiệc cho chim non thứ ba nhảy bên cạnh chị và ghi *"Your little one is safe."*, để chuyện chim non mất tích không bị bỏ lửng. Khi làm mục 6 thì thay chỗ này.

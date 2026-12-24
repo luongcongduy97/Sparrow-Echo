@@ -18,12 +18,14 @@ Mỗi tiếng vọng thêm một bè. Lượt đầu chỉ có một nhạc cụ
 - Chờ bấm phím đầu tiên: chỉ có hợp âm đệm ngân nhỏ. Bấm là nhạc vào phách 1.
 - Hết lượt: âm quét ngược 0,7 giây rồi vào lại phách 1.
 - Màn kết: cùng giai điệu, đủ 5 bè, nhanh lên 120 nhịp/phút, có vỗ tay. Fat Hen nhảy theo đúng phách.
+- Màn 10: bè kèn đuổi vang từ giây đầu.
+- Cảnh sau màn 7: Fat Hen ngân một mình giai điệu chính, chậm và thấp hơn một quãng tám. Những ô nhịp sáo thường đáp thì để trống, chỉ còn một nốt trầm.
 - Menu: 3 bè đầu, phát lặp.
 
 ## Tiếng động
 | Sự kiện | Âm thanh |
 |---|---|
-| Mổ hụt / kêu | Hai tiếng chíp trượt lên |
+| Mổ hụt / kêu | Hai tiếng chíp trượt lên, rồi một tiếng "bok" rất khẽ |
 | Nhặt hạt | Tiếng gõ gỗ ngắn |
 | Hạt về tổ | Ba nốt đi lên |
 | Gà phát hiện | "Bok" trầm, hai nảy |

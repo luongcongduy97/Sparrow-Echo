@@ -35,10 +35,20 @@ Nằm trong khối MODELS của `index.html`, tách riêng khỏi phần vẽ.
 - Đường bay cũ: chuỗi chấm mờ cùng màu tiếng vọng. Chấm sắp tới sáng hơn chấm đã qua.
 - Vòng mờ quanh gà: phạm vi nghe thấy sẻ đang bay, ngả đỏ khi gà đang đuổi. Tiếng kêu to: ba vòng tròn lan ra, cỏ rạp theo.
 - Công tắc nối với cổng của nó bằng một đường chấm. Có sẻ đứng thì công tắc lún xuống, phát sáng, và xung sáng chạy dọc đường chấm tới cổng.
-- Gà ngủ: nhắm mắt, chữ Z bay lên, vòng nghe thu nhỏ.
+- Gà ngủ: nhắm mắt, mỏ mấp máy, chữ Z bay lên xen với số vàng đếm từ 1 tới 20, vòng nghe thu nhỏ.
 - Gà đổi mục tiêu: dấu "!" trên đầu và chuỗi mũi tên đỏ chạy tới con bị đuổi.
 - Đang mang hạt: vòng tổ chuyển vàng và co nhịp vào trong, ba chim non trong tổ há mỏ đòi ăn.
 - Mọi dấu trên mặt sân được kéo nhẹ về phía mắt khi vẽ, nên cỏ không bao giờ che mất.
+
+## Manh mối cốt truyện
+Chỉ để nhìn, không ảnh hưởng luật chơi. Ý nghĩa nằm trong `story-v2.md`.
+
+- **Mọi màn:** trong tổ có một chiếc lông kem viền mật ong dài hơn chim non. Sẻ đứng yên hơn một giây thì cúi đầu bới đất như gà, rơm văng ra sau.
+- **Màn 5-9:** bàn tròn khăn ca-rô ngoài góc rào, một tách to và năm tách nhỏ theo màu năm con sẻ.
+- **Màn 6-10:** sợi dây từ chuông tới ổ gà. Màn 6-7 màu rơm. Từ màn 8 màu đỏ, và căng lên trong giây cuối trước khi thời gian quay lại.
+- **Màn 7:** vỏ trứng đốm vỡ trong ổ gà. Từ màn này, vách chuồng có bốn vạch phấn và một vạch dở.
+- **Cảnh sau màn 7** (khoảng 9,5 giây, chỉ lần đầu): máy quay đi từ gà ngồi sau cổng, tới vỏ trứng, tới vạch trên vách.
+- **Màn 10:** trong tổ chỉ còn hai chim non.
 
 ## Hoạt ảnh
 Mọi khớp là một lò xo giảm chấn đuổi theo mục tiêu (hàm `spr`, bước ẩn nên ổn định ở mọi tốc độ khung hình). Phần hình chỉ đọc kết quả mô phỏng, không bao giờ ghi ngược lại.

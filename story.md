@@ -24,6 +24,9 @@ Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết 
 ## Kết
 Hạt cuối cùng về tổ, thời gian không quay lại nữa. Fat Hen nhìn năm con sẻ nhảy quanh mình, nhận ra cuối cùng cũng có khách, và chị nhảy múa giữa mưa hạt. Dòng cuối: *"Best party in twenty seconds. She only ever wanted guests."*
 
+## Manh mối
+Mỗi màn cài vài chi tiết lạ và một câu ký ức không ký tên trên bảng qua màn, chuẩn bị cho cái kết mới trong `story-v2.md`. Cái kết ở trên vẫn là cái kết đang chơi, chỉ thêm chim non thứ ba bình an bên chị gà.
+
 ## Cách kể
 - Không có đoạn hội thoại dài. Mỗi màn một câu tiếng Anh ngắn, tối đa 12 từ.
 - Luật chơi được dạy bằng màn chơi, câu chữ chỉ gọi tên điều người chơi vừa thấy.
@@ -33,4 +36,4 @@ Câu mẫu:
 - Màn 1: *"She's asleep. Take one. Quietly."*
 - Màn 2: *"That blue bird is you, twenty seconds ago."*
 - Màn 4: *"Someone has to hold the door. Someone is you."*
-- Màn 10: *"Five of you. One of her. Seems fair."*
+- Màn 10: *"One of them is gone."* rồi *"Five of you. One of her. Seems fair."*

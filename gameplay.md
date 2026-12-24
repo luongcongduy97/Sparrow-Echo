@@ -31,7 +31,7 @@ Game dành cho nhiều người chơi, nên lượt dài 20 giây và gà chậm
 | Tạm dừng | Esc hoặc P | Nút Pause |
 | Tắt tiếng | M | Trong Pause |
 
-Rời cửa sổ thì game tự dừng. Pause có nút Skip level cho người bị kẹt và nút Graphics để đổi mức hình ảnh (Auto, Low, Medium, High). Tiến trình và số sẻ ít nhất mỗi màn được lưu trong máy.
+Rời cửa sổ thì game tự dừng. Pause có nút Skip level cho người bị kẹt và nút Graphics để đổi mức hình ảnh (Auto, Low, Medium, High). Tiến trình và số sẻ ít nhất mỗi màn được lưu trong máy. Màn hình Levels có nút Memories để đọc lại câu ký ức của các màn đã qua hoặc đã bỏ qua.
 
 ## 10 màn
 | # | Tên | Dạy hoặc thử thách | Hạt | Sẻ trong lời giải mẫu |
