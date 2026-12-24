@@ -4,11 +4,11 @@
 
 ## Luật
 1. Đồng hồ chỉ chạy khi người chơi bắt đầu bấm. Trước đó được nhìn sân và tính.
-2. Mỗi sẻ mang một hạt. Mang hạt thì bay chậm hơn gà một chút.
+2. Mỗi sẻ mang một hạt. Mang hạt thì bay chậm hơn gà.
 3. Tới gần hạt bấm mổ để nhặt. Bay vào tổ thì hạt tự rơi vào.
 4. Mổ khi không có hạt gần đó tạo tiếng kêu to. Đây là cách dụ gà.
 5. Gà nghe theo độ ồn: đứng yên gần như im, bay thì vừa, mổ hụt thì rất to.
-6. Gà đuổi con vừa gần vừa ồn nhất. Không nghe ai thì đi về chỗ canh.
+6. Gà đuổi con vừa gần vừa ồn nhất. Đuổi trộm đang mang hạt thì gà chạy nhanh hơn hẳn. Không nghe ai thì gà vội về chỗ canh.
 7. Bị gà chạm vào: sẻ rơi hạt và ngồi chóng mặt tới hết lượt. Gà đứng đắc ý một lúc. Có thể cố ý hy sinh.
 8. Trong vòng tròn tổ thì an toàn.
 9. Tối đa 5 sẻ mỗi màn (4 tiếng vọng và người chơi).
@@ -46,3 +46,4 @@ Nếu chậm tiến độ thì bỏ màn 6, 8, 9. Cơ chế tiếng vọng và k
 - Không dùng số ngẫu nhiên. Luật chơi chỉ dùng cộng, trừ, nhân, chia, căn bậc hai, nên mọi trình duyệt cho cùng kết quả.
 - Mỗi bước ghi một số nguyên: hướng bay và nút mổ. Tiếng vọng phát lại đúng dãy số đó.
 - Mỗi màn phải có một chuỗi thao tác chạy tự động chứng minh qua được.
+- Từ màn 2, dùng máy tìm kiếm thử xem một sẻ có tự thắng được không. Nếu có thì sửa sân.
