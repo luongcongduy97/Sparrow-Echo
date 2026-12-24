@@ -17,7 +17,8 @@ Mỗi tiếng vọng thêm một bè. Lượt đầu chỉ có một nhạc cụ
 - Gà đang đuổi: thêm bè kèn trầm nảy (sóng răng cưa lọc thấp), tắt khi gà về chỗ.
 - Chờ bấm phím đầu tiên: chỉ có hợp âm đệm ngân nhỏ. Bấm là nhạc vào phách 1.
 - Hết lượt: âm quét ngược 0,7 giây rồi vào lại phách 1.
-- Màn kết: cùng giai điệu, nhịp chấm dôi vui hơn, cho Fat Hen nhảy.
+- Màn kết: cùng giai điệu, đủ 5 bè, nhanh lên 120 nhịp/phút, có vỗ tay. Fat Hen nhảy theo đúng phách.
+- Menu: 3 bè đầu, phát lặp.
 
 ## Tiếng động
 | Sự kiện | Âm thanh |
@@ -27,12 +28,13 @@ Mỗi tiếng vọng thêm một bè. Lượt đầu chỉ có một nhạc cụ
 | Hạt về tổ | Ba nốt đi lên |
 | Gà phát hiện | "Bok" trầm, hai nảy |
 | Bị bắt | Tiếng trượt xuống, mềm |
+| Cổng mở / đóng | Tiếng gỗ đi lên / đi xuống |
 | 3 giây cuối | Mõ gỗ nhỏ mỗi giây |
 | Quay lại thời gian | Tiếng gió quét ngược |
 | Qua màn | Hợp âm rải Sol trưởng |
 
 ## Quy tắc
 - Tổng hợp hoàn toàn bằng Web Audio, không có file âm thanh.
-- Âm thanh chỉ bật sau thao tác đầu tiên của người chơi. Có nút tắt tiếng và nhớ lựa chọn.
+- Âm thanh chỉ bật sau thao tác đầu tiên của người chơi. Nút tắt tiếng và nút tắt nhạc riêng, có nhớ lựa chọn.
 - Ẩn tab thì ngừng tiếng. Có bộ nén ở đầu ra để không chói tai.
 - Nhạc nhỏ hơn tiếng động, vì tiếng động báo thông tin để giải đố.

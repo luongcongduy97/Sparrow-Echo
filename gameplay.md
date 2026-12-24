@@ -4,15 +4,17 @@
 
 ## Luật
 1. Đồng hồ chỉ chạy khi người chơi bắt đầu bấm. Trước đó được nhìn sân và tính.
-2. Mỗi sẻ mang một hạt. Mang hạt thì bay chậm hơn gà.
+2. Mỗi lần một sẻ mang được một hạt. Mang hạt thì bay chậm hơn gà.
 3. Tới gần hạt bấm mổ để nhặt. Bay vào tổ thì hạt tự rơi vào.
-4. Mổ khi không có hạt gần đó tạo tiếng kêu to. Đây là cách dụ gà.
-5. Gà nghe theo độ ồn: đứng yên gần như im, bay thì vừa, mổ hụt thì rất to.
-6. Gà đuổi con vừa gần vừa ồn nhất. Đuổi trộm đang mang hạt thì gà chạy nhanh hơn hẳn. Không nghe ai thì gà vội về chỗ canh.
-7. Bị gà chạm vào: sẻ rơi hạt và ngồi chóng mặt tới hết lượt. Gà đứng đắc ý một lúc. Có thể cố ý hy sinh.
-8. Trong vòng tròn tổ thì an toàn.
-9. Tối đa 5 sẻ mỗi màn (4 tiếng vọng và người chơi).
-10. Tiếng vọng lặp **thao tác**, không lặp kết quả. Nếu gà đổi hướng vì người chơi, tiếng vọng vẫn làm y như cũ và có thể bị bắt.
+4. Mổ khi không có hạt gần đó tạo tiếng kêu to. Đây là cách dụ gà, và không làm sẻ chậm lại.
+5. Gà nghe theo độ ồn: đứng yên gần như im, bay thì vừa, kêu thì rất to.
+6. Gà đuổi con vừa gần vừa ồn nhất, biết đi vòng bụi cây. Đuổi con mang hạt thì chạy nhanh hơn. Không nghe ai thì vội về chỗ canh.
+7. Gà ngủ (màn 1, 4, 6) chỉ tỉnh khi có tiếng kêu hoặc có sẻ bay sát bên.
+8. Bị gà chạm vào: sẻ rơi hạt và ngồi chóng mặt tới hết lượt. Có thể cố ý hy sinh.
+9. Trong vòng tròn tổ thì an toàn.
+10. Cổng chỉ mở khi mọi công tắc cùng màu đang có sẻ đứng. Cổng đóng chặn cả sẻ lẫn gà.
+11. Tối đa 5 sẻ mỗi màn (4 tiếng vọng và người chơi).
+12. Tiếng vọng lặp **thao tác**, không lặp kết quả. Nếu gà đổi hướng vì người chơi, tiếng vọng vẫn làm y như cũ và có thể bị bắt.
 
 ## Điều khiển
 | | Máy tính | Điện thoại |
@@ -23,23 +25,24 @@
 | Kết thúc lượt sớm | Enter | Nút Done |
 | Xóa sẻ cuối | Z | Nút Undo bird |
 | Chơi lại màn | X | Nút Restart |
-| Tắt tiếng | M | Nút Sound |
+| Tạm dừng | Esc hoặc P | Nút Pause |
+| Tắt tiếng | M | Trong Pause |
 
-## 10 màn (kế hoạch)
-| # | Tên | Dạy hoặc thử thách | Hạt |
-|---|---|---|---|
-| 1 | First Crumb | Bay, nhặt, về tổ. Gà ngủ. | 1 |
-| 2 | Two of Me | Tiếng vọng dụ gà, mình lấy hạt. | 1 |
-| 3 | Loud and Near | Tiếng kêu to thắng khoảng cách. | 2 |
-| 4 | Hold the Door | Công tắc đầu tiên, cổng chỉ mở khi có sẻ đứng. | 1 |
-| 5 | Door and Dinner | Cổng và gà cùng lúc. | 2 |
-| 6 | Two Doors | Hai công tắc, hai cổng nối tiếp. | 2 |
-| 7 | Hen House | Dụ gà vào chuồng rồi thả công tắc để nhốt. | 3 |
-| 8 | On the Beat | Hai công tắc phải giữ cùng lúc. | 2 |
-| 9 | Four Corners | Bốn sẻ, bốn việc, sát giờ. | 3 |
-| 10 | The Party | Dùng tất cả. Gà thua và nhảy múa. | 4 |
+Rời cửa sổ thì game tự dừng. Pause có nút Skip level cho người bị kẹt. Tiến trình và số sẻ ít nhất mỗi màn được lưu trong máy.
 
-Nếu chậm tiến độ thì bỏ màn 6, 8, 9. Cơ chế tiếng vọng và kiểm thử không cắt.
+## 10 màn
+| # | Tên | Dạy hoặc thử thách | Hạt | Sẻ trong lời giải mẫu |
+|---|---|---|---|---|
+| 1 | First Crumb | Bay, nhặt, về tổ. Gà ngủ. | 1 | 1 |
+| 2 | Two of Me | Tiếng vọng dụ gà, mình lấy hạt. | 1 | 2 |
+| 3 | Loud and Near | Tiếng kêu to thắng khoảng cách. | 2 | 3 |
+| 4 | Hold the Door | Công tắc đầu tiên. Gà ngủ. | 1 | 2 |
+| 5 | Door and Dinner | Cổng và gà cùng lúc. | 2 | 4 |
+| 6 | Two Doors | Hai cổng nối tiếp, gà ngủ gần đó. | 2 | 4 |
+| 7 | Hen House | Dụ gà vào chuồng rồi thả công tắc để nhốt. | 3 | 4 |
+| 8 | On the Beat | Một cổng cần hai công tắc cùng lúc. | 2 | 5 |
+| 9 | Four Corners | Công tắc mở góc đối diện. Một sẻ mang hai chuyến. | 3 | 5 |
+| 10 | The Party | Dùng tất cả. Gà thua và nhảy múa. | 4 | 5 |
 
 ## Kỹ thuật mô phỏng
 - 60 bước mỗi giây, mỗi lượt đúng 600 bước. Phần vẽ chỉ nội suy, không ảnh hưởng kết quả.

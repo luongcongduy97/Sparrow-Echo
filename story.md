@@ -15,14 +15,14 @@ Trong tổ có một quả chuông đồng cũ. Mỗi lần chuông ngân hết 
 ## Diễn biến
 | Màn | Chuyện xảy ra |
 |---|---|
-| 1 | Gà ngủ. Sparrow lấy được hạt đầu tiên. |
-| 2-3 | Gà tỉnh. Sparrow phát hiện chuông và tiếng vọng. |
-| 4-7 | Gà đóng cổng rào. Bầy sẻ một-mình học cách giữ cửa cho nhau. |
-| 8-9 | Gà canh rất gắt. Cả bầy phải đúng nhịp từng giây. |
-| 10 | Năm Sparrow vào tận bàn tiệc. Gà thua. |
+| 1 | Buổi chiều. Gà ngủ. Sparrow lấy được hạt đầu tiên. |
+| 2-3 | Gà tỉnh. Sparrow phát hiện tiếng vọng. |
+| 4-7 | Nắng ngả vàng. Có cổng rào, và bầy sẻ một-mình học cách giữ cửa cho nhau. |
+| 8-9 | Hoàng hôn, lồng đèn sáng lên. Cả bầy phải đúng nhịp từng giây. |
+| 10 | Buổi tối, bàn tiệc đã bày sẵn. Năm Sparrow vào tận nơi. |
 
 ## Kết
-Hạt cuối cùng về tổ, chuông không quay lại nữa. Fat Hen nhìn năm con sẻ nhảy quanh sân, nhận ra cuối cùng cũng có khách, và chị nhảy múa. Các tiếng vọng tan dần thành hạt rơi xuống tổ. Dòng cuối: *"Best party in ten seconds."*
+Hạt cuối cùng về tổ, thời gian không quay lại nữa. Fat Hen nhìn năm con sẻ nhảy quanh mình, nhận ra cuối cùng cũng có khách, và chị nhảy múa giữa mưa hạt. Dòng cuối: *"Best party in ten seconds. She only ever wanted guests."*
 
 ## Cách kể
 - Không có đoạn hội thoại dài. Mỗi màn một câu tiếng Anh ngắn, tối đa 12 từ.
