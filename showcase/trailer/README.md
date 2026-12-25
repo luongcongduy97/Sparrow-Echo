@@ -14,6 +14,7 @@ An 82-second, music-only trailer (English on screen), recorded live from the gam
 | `cards.mjs` | captions, title and thumbnail text |
 | `music.py` | the original tune, "Twenty Seconds to Supper" (needs only numpy) |
 | `render.mjs` | the final join |
+| `itch.mjs` | cover (630x500) and five screenshots for itch.io, into `../itch/` |
 | `fonts/` | Nunito and Lilita One, SIL Open Font License 1.1 |
 
 ## Make it again
