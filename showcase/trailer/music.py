@@ -128,8 +128,8 @@ def hall():                                                                    #
     return o
 F = 1 << int(np.ceil(np.log2(N + 3 * SR))); IR = hall(); mix = np.stack([dry[c] + .62 * np.fft.irfft(np.fft.rfft(wet[c], F) * np.fft.rfft(IR[c], F), F)[:N] for c in range(2)])
 f = np.fft.rfftfreq(N, 1 / SR); eq = (f / 32) ** 2 / (1 + (f / 32) ** 2) * (1 + .22 / (1 + ((f - 260) / 160) ** 2) * -1) * (1 + .18 / (1 + ((f - 5200) / 3000) ** 2)); mix = np.fft.irfft(np.fft.rfft(mix) * eq, N)
-e = np.sqrt(np.convolve((mix ** 2).mean(0), np.ones(4800) / 4800, 'same')) + 1e-9; thr = np.percentile(e, 70); g = np.where(e > thr, (thr / e) ** .35, 1.); mix *= np.convolve(g, np.ones(9600) / 9600, 'same')
-mix = np.tanh(mix / np.percentile(np.abs(mix), 99.95) * .82); t = np.arange(N) / SR; mix *= np.clip(t / .03, 0, 1) * np.clip((82.0 - t) / 1.1, 0, 1) ** 1.3
+e = np.sqrt(np.convolve((mix ** 2).mean(0), np.ones(4800) / 4800, 'same')) + 1e-9; thr = np.percentile(e, 80); g = np.where(e > thr, (thr / e) ** .15, 1.); mix *= np.convolve(g, np.ones(9600) / 9600, 'same')
+swell = np.interp(np.arange(N) / SR, [0, 54, 55.4, 65, 70, 70.6, 76, 82], [1, 1, .74, .74, .86, 1.06, 1.0, .95]); mix *= swell; mix = np.tanh(mix / np.percentile(np.abs(mix), 99.95) * .82); t = np.arange(N) / SR; mix *= np.clip(t / .03, 0, 1) * np.clip((82.0 - t) / 1.1, 0, 1) ** 1.3
 out = sys.argv[1] if len(sys.argv) > 1 else 'music.wav'
 with wave.open(out, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix * .92, -1, 1).T * 32767).astype('<i2').tobytes())
 print('rms per 4 bars', [round(float(20 * np.log10(np.sqrt((mix[:, int(i * 6.4 * SR):int((i + 1) * 6.4 * SR)] ** 2).mean()) + 1e-9)), 1) for i in range(13)])
